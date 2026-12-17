@@ -1,6 +1,6 @@
-# Lab 6: Fail2Ban
+# Lab : Fail2Ban
 
-Report file: `Module 6 Lab 6 Fail2Ban Report.docx`
+
 
 ## Overview
 
