@@ -100,7 +100,4 @@ Key terms:
 
 ---
 
-## Notes for the report
-
-- Replace the placeholders on the report's title page (name, course, section, professor).
-- The report describes the screenshots in the passive voice and answers the review questions.
+**author**  :Dawit Nigus | Cyber security student at ETEI
